@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Claim denials playbook</title>
+<meta name="claude:search" content="A portfolio dashboard about why health insurers deny claims, built on 2025 federal marketplace data. Readers look up an insurer, see its denial rate and reasons, and get a short list of what to check before billing. White page with one ultramarine accent, a ranked reason chart, a lookup tool and a five-year trend.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Claim Denials Playbook: why insurers say no, and what to check first">
+<meta property="og:description" content="534 million claims from 2025, analyzed with SQL and Python, by Lokesh Salapadi.">
+<meta property="og:url" content="https://lokesh-salapadi.github.io/claim-denials-playbook/">
+<meta property="og:image" content="https://lokesh-salapadi.github.io/claim-denials-playbook/preview.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Spectral:wght@500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d0e18);--ink:light-dark(#14110f,#eceef7);--soft:light-dark(#5b5f6b,#a5a9ba);--line:light-dark(#dcdee5,#2a2d40);--key:light-dark(#1d2bd8,#8c96ff);--rest:light-dark(#b4b9c6,#4d5268);--tint:light-dark(#eef0ff,#171a35)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(30px,4vw,60px) max(5vw,16px)}.in{max-width:1160px;margin:auto}
+h1,h2{font-family:Spectral,Georgia,serif;font-weight:600;line-height:1.08;margin:0;text-wrap:balance}
+h1{font-size:clamp(33px,4.6vw,52px)}h2{font-size:clamp(25px,2.9vw,34px)}
+p{margin:.6em 0 0;max-width:66ch}.soft{color:var(--soft)}a{color:var(--key)}small,.sm{font-size:14px}
+b,strong{font-weight:600}.num{font-variant-numeric:tabular-nums}
+:focus-visible{outline:3px solid var(--key);outline-offset:2px}
+.top{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:32px 60px;align-items:center}
+.r{display:grid;grid-template-columns:minmax(0,1fr) 52px;gap:2px 12px;padding:7px 0;font-size:15px}.r div{grid-column:1/-1;height:16px}
+.r i{display:block;height:16px;background:var(--rest);border-radius:0 4px 4px 0}.r.k i{background:var(--key)}.r b{text-align:right}.r.k span{font-weight:600}
+.keyline{display:flex;flex-wrap:wrap;gap:6px 20px;font-size:14px;color:var(--soft);margin:0 0 8px}.keyline i{display:inline-block;width:13px;height:13px;border-radius:3px;margin-right:6px;vertical-align:-2px}
+.nums{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px 32px;border-top:2px solid var(--ink);margin-top:38px;padding-top:18px}
+.nums b{display:block;font:600 clamp(28px,3.4vw,42px)/1 Spectral,Georgia,serif}.nums span{display:block;margin-top:7px;font-size:14px;line-height:1.42;color:var(--soft)}
+.tool{background:var(--tint)}.pick{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr) minmax(0,1fr);gap:14px;margin-top:22px}
+label{font-size:14px;font-weight:500}select,input{display:block;width:100%;margin-top:5px;min-height:46px;padding:0 12px;font:16px Inter,system-ui,sans-serif;color:var(--ink);background:var(--bg);border:1px solid var(--soft);border-radius:8px}
+.out{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:28px 56px;margin-top:28px}
+.big{font:600 clamp(54px,8vw,88px)/.95 Spectral,Georgia,serif;color:var(--key)}
+.do{margin:14px 0 0;padding:0;list-style:none}.do li{padding:12px 0;border-top:1px solid var(--line)}.do li span{display:block;color:var(--soft);font-size:15px}
+.warn{border:1px solid var(--soft);border-radius:8px;padding:10px 14px;margin-top:14px;font-size:14px}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px 60px}
+.cols{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;align-items:end;height:220px;margin-top:22px;border-bottom:1px solid var(--soft)}
+.cols div{display:flex;flex-direction:column;justify-content:flex-end;height:100%;text-align:center;font-weight:600}.cols i{display:block;background:var(--rest);border-radius:4px 4px 0 0;margin-top:5px}.cols div:last-child i{background:var(--key)}
+.yrs{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;text-align:center;font-size:14px;color:var(--soft);margin-top:6px}
+.win{margin-top:22px}.win h3{font:600 16px/1.3 Inter,system-ui,sans-serif;margin:22px 0 6px}.meter{display:flex;gap:2px;height:30px}.meter i{background:var(--key);border-radius:4px 0 0 4px}.meter u{flex:1;background:var(--rest);border-radius:0 4px 4px 0}
+.lab{display:flex;justify-content:space-between;gap:12px;font-size:14px;margin-top:5px;color:var(--soft)}.lab b{color:var(--ink)}
+.scroll{overflow-x:auto}pre{margin:14px 0 0;padding:18px;border:1px solid var(--line);border-radius:10px;font:13.5px/1.5 ui-monospace,Menlo,monospace}
+ul.m{padding-left:1.1em;margin:12px 0 0}ul.m li{margin:8px 0}
+button{min-height:44px;padding:0 18px;border-radius:8px;border:1px solid var(--soft);background:var(--bg);color:var(--ink);font:500 15px Inter,system-ui,sans-serif;cursor:pointer}
+@media(max-width:820px){.top,.out,.two{grid-template-columns:minmax(0,1fr)}.nums{grid-template-columns:repeat(2,minmax(0,1fr))}.pick{grid-template-columns:minmax(0,1fr)}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style></head><body>
+
+<section class="band"><div class="in">
+<div class="top">
+<div><p class="soft" style="margin:0 0 14px">Healthcare data project by Lokesh Salapadi</p>
+<h1>More than a third of claim denial reasons can be checked before the bill goes out</h1>
+<p>In 2025, HealthCare.gov insurers turned down 84 million in-network claims. Some denials need a fight. Many come down to a missing authorization, a lapsed plan or a paperwork mistake.</p></div>
+<div><div class="keyline"><span><i style="background:var(--key)"></i>A billing team can check this first</span><span><i style="background:var(--rest)"></i>Other reasons</span></div>
+<div id="why" role="img" aria-label="Share of denial reasons in 2025"></div>
+<p class="soft sm">Share of in-network denial reasons, 2025. One claim can have more than one reason.</p></div>
+</div>
+<div class="nums" id="nums"></div>
+</div></section>
+
+<section class="band tool"><div class="in">
+<h2>Look up an insurer and see what to check first</h2>
+<p class="soft">Covers the 29 states that used HealthCare.gov and had data for 2025. Connecticut runs its own marketplace, so it isn't in this file.</p>
+<div class="pick"><label for="st">State<select id="st"></select></label><label for="is">Insurer<select id="is"></select></label><label for="vol">Claims you send a month<input id="vol" type="number" inputmode="numeric" min="0" max="1000000" step="50" value="500"></label></div>
+<div class="out"><div id="left" aria-live="polite"></div><div id="right"></div></div>
+</div></section>
+
+<section class="band"><div class="in two">
+<div><h2>Denials fell in 2025, even among the same insurers</h2>
+<p class="soft">Share of in-network claims denied, by the year of care.</p>
+<div class="cols num" id="cols"></div><div class="yrs num" id="yrs"></div>
+<p class="sm soft" id="same"></p></div>
+<div><h2>Almost nobody appeals, yet more than a quarter of appeals win</h2>
+<p class="soft">How appeals to the insurer ended in 2025.</p>
+<div class="win num" id="win"></div></div>
+</div></section>
+
+<section class="band tool"><div class="in two">
+<div><h2>How it was built</h2>
+<ul class="m"><li><strong>Data:</strong> five years of the federal <a href="https://www.cms.gov/marketplace/resources/data/public-use-files">Transparency in Coverage files</a> from CMS. The newest file came out in October 2026 and covers 2025 claims.</li>
+<li><strong>Tools:</strong> Python to clean the Excel files, SQL (joins, window functions) in SQLite for every number here.</li>
+<li><strong>Check:</strong> the same method on 2024 claims gives 157 insurers, 451 million claims and a 19% denial rate, which matches <a href="https://www.kff.org/patient-consumer-protections/claims-denials-and-appeals-in-aca-marketplace-plans-in-2024/">KFF's published analysis</a>.</li></ul>
+<h2 style="margin-top:34px">What it can't tell you</h2>
+<ul class="m"><li>It covers individual HealthCare.gov plans only. Employer plans, Medicare and Medicaid are not included.</li>
+<li>Insurers report their own numbers. A high rate doesn't prove an insurer did something wrong.</li>
+<li>"Can be checked" means a team could catch it, not that every one of these denials was avoidable.</li>
+<li>More than a third of reasons are only labelled "other", so the true causes are partly hidden.</li>
+<li>Reasons are reported only for plans still sold in 2027, about three quarters of all claims.</li></ul></div>
+<div><div style="display:flex;justify-content:space-between;align-items:center;gap:12px"><strong>The query behind the lookup</strong><button id="copy" type="button">Copy SQL</button></div>
+<pre class="scroll"><code id="sql"></code></pre></div>
+</div></section>
+
+<script>
+{
+const D=/*DATA*/;
+const $=i=>document.getElementById(i),esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';'),f=n=>Math.round(n).toLocaleString('en-US'),p=(a,b)=>(100*a/b).toFixed(1)+'%';
+const rows=(a,t)=>{const m=Math.max(...a.map(x=>x[1]));return a.map(([k,v])=>`<div class="r num ${D.check[k][0]?'k':''}"><span>${esc(k)}</span><b>${v/t<.005?'&lt;1':(100*v/t).toFixed(0)}%</b><div><i style="width:${100*v/m}%"></i></div></div>`).join('')};
+$('why').innerHTML=rows(D.reasons,D.reasons.reduce((s,x)=>s+x[1],0));
+$('nums').innerHTML=D.nums.map(n=>`<div><b class="num">${esc(n[0])}</b><span>${esc(n[1])}</span></div>`).join('');
+const S=[...new Set(D.ins.map(x=>x.s))].sort((a,b)=>D.names[a].localeCompare(D.names[b]));
+$('st').innerHTML=S.map(s=>`<option value="${s}">${esc(D.names[s])}</option>`).join('');
+const list=()=>D.ins.map((x,i)=>[x,i]).filter(([x])=>x.s===$('st').value).sort((a,b)=>b[0].r-a[0].r);
+function fill(){$('is').innerHTML=list().map(([x,i])=>`<option value="${i}">${esc(x.n)}</option>`).join('');show()}
+function show(){const x=D.ins[$('is').value],rate=100*x.k/x.r,us=D.us,T=x.w.reduce((s,a)=>s+a[1],0),w=[...x.w].sort((a,b)=>b[1]-a[1]),c=w.filter(a=>D.check[a[0]][0]),vol=Math.max(0,+$('vol').value||0),ex=vol*rate/100,share=T?c.reduce((s,a)=>s+a[1],0)/T:0;
+ const diff=rate-us,cmp=Math.abs(diff)<.5?'about the same as':diff>0?`${diff.toFixed(1)} points above`:`${(-diff).toFixed(1)} points below`;
+ let h=`<div class="big num">${rate.toFixed(1)}%</div><p><strong>of in-network claims denied in 2025</strong>, ${cmp} the ${us.toFixed(1)}% average. That is ${f(x.k)} of ${f(x.r)} claims.</p>`;
+ if(rate>60)h+=`<div class="warn">This is far above every other insurer and may be a reporting error in the CMS file. Ask the insurer before using it.</div>`;
+ if(vol&&rate<=60)h+=`<p>If you send <strong>${f(vol)}</strong> claims a month, expect about <strong>${f(ex)}</strong> denials at this rate.${T?` About <strong>${f(share*100)}%</strong> of this insurer's denial reasons are ones you can check first.`:''}</p>`;
+ const ap=[];if(x.pr>0&&x.pd!=null)ap.push(`Prior authorization: ${f(x.pd)} of ${f(x.pr)} requests denied (${p(x.pd,x.pr)}).`);
+ if(x.af>=10&&x.aw!=null)ap.push(`Claim appeals: ${f(x.aw)} of ${f(x.af)} won (${p(x.aw,x.af)}).`);if(x.qf>=10&&x.qw!=null)ap.push(`Authorization appeals: ${f(x.qw)} of ${f(x.qf)} won (${p(x.qw,x.qf)}).`);
+ $('left').innerHTML=h+(ap.length?`<ul class="m soft sm">${ap.map(a=>`<li>${a}</li>`).join('')}</ul>`:'');
+ $('right').innerHTML=T?`<strong>Check these first</strong><ol class="do">${c.map(a=>`<li><b>${esc(D.check[a[0]][1])}</b><span>${esc(a[0])}: ${(100*a[1]/T).toFixed(0)}% of this insurer's denial reasons</span></li>`).join('')||'<li>This insurer reported no denials in the checkable groups.</li>'}</ol><details style="margin-top:10px"><summary style="cursor:pointer;min-height:36px">All reasons for this insurer</summary>${rows(w,T)}</details>`:'<strong>No reasons reported</strong><p class="soft">CMS has no 2025 denial reasons for this insurer, usually because its 2025 plans are no longer sold.</p>'}
+$('st').value='TX';fill();$('st').onchange=fill;$('is').onchange=show;$('vol').oninput=show;
+const M=22;$('cols').innerHTML=D.trend.map(t=>`<div>${t[1].toFixed(1)}%<i style="height:${86*t[1]/M}%"></i></div>`).join('');$('yrs').innerHTML=D.trend.map(t=>`<span>${t[0]}</span>`).join('');
+$('same').textContent=`The list of insurers changes each year. Among the ${D.same[0]} that reported in both years, the rate went from ${D.same[1]}% in 2024 to ${D.same[2]}% in 2025.`;
+$('win').innerHTML=D.appeals.map(a=>`<h3>${esc(a[0])}</h3><p class="sm soft" style="margin:0 0 8px">${esc(a[1])}</p><div class="meter"><i style="width:${a[2]}%"></i><u></u></div><div class="lab"><span><b>${a[2].toFixed(0)}%</b> won by the patient or provider</span><span>${(100-a[2]).toFixed(0)}% kept as denied</span></div>`).join('');
+$('sql').textContent=D.sql;
+$('copy').onclick=async()=>{try{await navigator.clipboard.writeText(D.sql);$('copy').textContent='Copied'}catch{$('copy').textContent='Select the text to copy'}setTimeout(()=>$('copy').textContent='Copy SQL',2000)};
+}
+</script>
+</body></html>

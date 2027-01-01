@@ -1,0 +1,9 @@
+reason,checkable,denials,pct
+"Other, not explained",0,30421762.0,35.1
+Administrative error,1,15675997.0,18.1
+Service not covered by the plan,0,13325954.0,15.4
+No prior authorization or referral,1,9392638.0,10.8
+Patient not covered on that date,1,7061384.0,8.1
+Not medically necessary,0,5666556.0,6.5
+Benefit limit reached,0,5035141.0,5.8
+Experimental or cosmetic,0,81983.0,0.1

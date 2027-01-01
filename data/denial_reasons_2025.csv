@@ -1,0 +1,837 @@
+state,issuer_id,reason,denials
+AK,38344,Administrative error,2292
+AK,38344,Benefit limit reached,70
+AK,38344,Experimental or cosmetic,1610
+AK,38344,No prior authorization or referral,23234
+AK,38344,Not medically necessary,12888
+AK,38344,"Other, not explained",274011
+AK,38344,Patient not covered on that date,12016
+AK,38344,Service not covered by the plan,26573
+AK,73836,Administrative error,5219
+AK,73836,Benefit limit reached,11
+AK,73836,Experimental or cosmetic,40
+AK,73836,No prior authorization or referral,2169
+AK,73836,Not medically necessary,14
+AK,73836,"Other, not explained",1304
+AK,73836,Patient not covered on that date,29
+AK,73836,Service not covered by the plan,7314
+AL,46944,Administrative error,601664
+AL,46944,Benefit limit reached,396677
+AL,46944,Experimental or cosmetic,90
+AL,46944,No prior authorization or referral,270770
+AL,46944,Not medically necessary,22968
+AL,46944,"Other, not explained",12297
+AL,46944,Patient not covered on that date,417249
+AL,46944,Service not covered by the plan,640313
+AL,53932,Administrative error,119868
+AL,53932,Benefit limit reached,82359
+AL,53932,No prior authorization or referral,176039
+AL,53932,Not medically necessary,155894
+AL,53932,"Other, not explained",128610
+AL,53932,Patient not covered on that date,44023
+AL,53932,Service not covered by the plan,155682
+AL,69461,Administrative error,213992
+AL,69461,Benefit limit reached,1629
+AL,69461,Experimental or cosmetic,41
+AL,69461,No prior authorization or referral,22712
+AL,69461,Not medically necessary,246
+AL,69461,"Other, not explained",398399
+AL,69461,Patient not covered on that date,141773
+AL,69461,Service not covered by the plan,18525
+AR,13262,Administrative error,62372
+AR,13262,Benefit limit reached,71791
+AR,13262,Experimental or cosmetic,11
+AR,13262,No prior authorization or referral,16717
+AR,13262,Not medically necessary,691
+AR,13262,"Other, not explained",103461
+AR,13262,Patient not covered on that date,22606
+AR,13262,Service not covered by the plan,857
+AR,48772,Administrative error,69677
+AR,48772,Benefit limit reached,110668
+AR,48772,No prior authorization or referral,23891
+AR,48772,Not medically necessary,79
+AR,48772,"Other, not explained",55604
+AR,48772,Patient not covered on that date,39354
+AR,48772,Service not covered by the plan,751
+AR,70525,Administrative error,12525
+AR,70525,Benefit limit reached,7787
+AR,70525,No prior authorization or referral,16889
+AR,70525,Not medically necessary,15637
+AR,70525,"Other, not explained",15648
+AR,70525,Patient not covered on that date,3277
+AR,70525,Service not covered by the plan,18496
+AR,75293,Administrative error,204315
+AR,75293,Benefit limit reached,340987
+AR,75293,No prior authorization or referral,71649
+AR,75293,Not medically necessary,201
+AR,75293,"Other, not explained",89562
+AR,75293,Patient not covered on that date,52229
+AR,75293,Service not covered by the plan,1224
+AZ,13877,Administrative error,29957
+AZ,13877,Benefit limit reached,17590
+AZ,13877,Experimental or cosmetic,165
+AZ,13877,No prior authorization or referral,12374
+AZ,13877,Not medically necessary,53
+AZ,13877,"Other, not explained",10138
+AZ,13877,Patient not covered on that date,1556
+AZ,13877,Service not covered by the plan,9305
+AZ,40702,Administrative error,117071
+AZ,40702,Benefit limit reached,458
+AZ,40702,Experimental or cosmetic,12
+AZ,40702,No prior authorization or referral,19517
+AZ,40702,Not medically necessary,57
+AZ,40702,"Other, not explained",330734
+AZ,40702,Patient not covered on that date,32323
+AZ,40702,Service not covered by the plan,27218
+AZ,53901,Administrative error,1786
+AZ,53901,"Other, not explained",5870
+AZ,53901,Patient not covered on that date,16
+AZ,53901,Service not covered by the plan,246
+AZ,85533,Benefit limit reached,183
+AZ,85533,No prior authorization or referral,13
+AZ,85533,"Other, not explained",4710
+AZ,85533,Patient not covered on that date,183
+AZ,91450,Administrative error,71235
+AZ,91450,Benefit limit reached,52134
+AZ,91450,No prior authorization or referral,137014
+AZ,91450,Not medically necessary,125512
+AZ,91450,"Other, not explained",90892
+AZ,91450,Patient not covered on that date,21463
+AZ,91450,Service not covered by the plan,137343
+DE,72760,Administrative error,7181
+DE,72760,Benefit limit reached,11998
+DE,72760,No prior authorization or referral,6682
+DE,72760,"Other, not explained",5191
+DE,72760,Patient not covered on that date,7199
+DE,72760,Service not covered by the plan,9675
+DE,76168,Administrative error,13
+DE,76168,Benefit limit reached,2286
+DE,76168,Experimental or cosmetic,651
+DE,76168,No prior authorization or referral,2534
+DE,76168,Not medically necessary,12983
+DE,76168,"Other, not explained",180495
+DE,76168,Patient not covered on that date,15520
+DE,76168,Service not covered by the plan,8150
+FL,16842,Administrative error,170930
+FL,16842,Benefit limit reached,12654
+FL,16842,Experimental or cosmetic,1527
+FL,16842,No prior authorization or referral,2378
+FL,16842,Not medically necessary,795
+FL,16842,"Other, not explained",416172
+FL,16842,Patient not covered on that date,413
+FL,16842,Service not covered by the plan,12679
+FL,19898,Administrative error,16538
+FL,19898,Benefit limit reached,1002
+FL,19898,Experimental or cosmetic,26
+FL,19898,No prior authorization or referral,21542
+FL,19898,"Other, not explained",133565
+FL,19898,Patient not covered on that date,4021
+FL,19898,Service not covered by the plan,16612
+FL,30252,Administrative error,895063
+FL,30252,Benefit limit reached,33861
+FL,30252,Experimental or cosmetic,2350
+FL,30252,No prior authorization or referral,14303
+FL,30252,Not medically necessary,1272
+FL,30252,"Other, not explained",1607991
+FL,30252,Patient not covered on that date,1601
+FL,30252,Service not covered by the plan,29960
+FL,36194,Administrative error,69886
+FL,36194,Benefit limit reached,24537
+FL,36194,No prior authorization or referral,55916
+FL,36194,Not medically necessary,17087
+FL,36194,"Other, not explained",393665
+FL,36194,Patient not covered on that date,24412
+FL,36194,Service not covered by the plan,32250
+FL,44228,Administrative error,2037
+FL,44228,Benefit limit reached,38
+FL,44228,No prior authorization or referral,5605
+FL,44228,Not medically necessary,663
+FL,44228,"Other, not explained",5125
+FL,44228,Patient not covered on that date,28
+FL,44228,Service not covered by the plan,5312
+FL,49004,Administrative error,1408580
+FL,49004,Benefit limit reached,838591
+FL,49004,No prior authorization or referral,1212208
+FL,49004,Not medically necessary,1066494
+FL,49004,"Other, not explained",2062279
+FL,49004,Patient not covered on that date,318392
+FL,49004,Service not covered by the plan,1377685
+FL,66966,Administrative error,70388
+FL,66966,Benefit limit reached,6304
+FL,66966,No prior authorization or referral,5856
+FL,66966,"Other, not explained",4123
+FL,66966,Service not covered by the plan,9371
+FL,67926,Administrative error,40469
+FL,67926,Benefit limit reached,60073
+FL,67926,No prior authorization or referral,24834
+FL,67926,"Other, not explained",50958
+FL,67926,Patient not covered on that date,11051
+FL,67926,Service not covered by the plan,40454
+FL,68398,Administrative error,127817
+FL,68398,Benefit limit reached,348
+FL,68398,No prior authorization or referral,110338
+FL,68398,Not medically necessary,93
+FL,68398,"Other, not explained",277333
+FL,68398,Patient not covered on that date,147398
+FL,68398,Service not covered by the plan,92198
+HI,18350,Administrative error,35292
+HI,18350,Benefit limit reached,15569
+HI,18350,Experimental or cosmetic,172
+HI,18350,No prior authorization or referral,4971
+HI,18350,Not medically necessary,4678
+HI,18350,"Other, not explained",143066
+HI,18350,Patient not covered on that date,2613
+HI,18350,Service not covered by the plan,8970
+IA,25896,Administrative error,162508
+IA,25896,Benefit limit reached,96135
+IA,25896,Experimental or cosmetic,5207
+IA,25896,No prior authorization or referral,40008
+IA,25896,Not medically necessary,12126
+IA,25896,"Other, not explained",489656
+IA,25896,Patient not covered on that date,7300
+IA,25896,Service not covered by the plan,13794
+IA,45819,Administrative error,25936
+IA,45819,Benefit limit reached,95
+IA,45819,Experimental or cosmetic,225
+IA,45819,No prior authorization or referral,2076
+IA,45819,Not medically necessary,20
+IA,45819,"Other, not explained",8598
+IA,45819,Patient not covered on that date,188
+IA,45819,Service not covered by the plan,1681
+IA,48286,Administrative error,15253
+IA,48286,Benefit limit reached,5609
+IA,48286,No prior authorization or referral,12998
+IA,48286,Not medically necessary,11654
+IA,48286,"Other, not explained",9068
+IA,48286,Patient not covered on that date,5319
+IA,48286,Service not covered by the plan,13888
+IA,56610,Administrative error,667
+IA,56610,No prior authorization or referral,704
+IA,56610,"Other, not explained",1580
+IA,56610,Patient not covered on that date,642
+IA,56610,Service not covered by the plan,760
+IN,35065,Administrative error,122475
+IN,35065,Benefit limit reached,69176
+IN,35065,No prior authorization or referral,215582
+IN,35065,Not medically necessary,200293
+IN,35065,"Other, not explained",112871
+IN,35065,Patient not covered on that date,26744
+IN,35065,Service not covered by the plan,187416
+IN,72850,Administrative error,2179
+IN,72850,Benefit limit reached,45
+IN,72850,No prior authorization or referral,2342
+IN,72850,"Other, not explained",3245
+IN,72850,Patient not covered on that date,909
+IN,72850,Service not covered by the plan,1802
+KS,18558,Administrative error,14215
+KS,18558,Benefit limit reached,11419
+KS,18558,Experimental or cosmetic,2040
+KS,18558,No prior authorization or referral,4954
+KS,18558,Not medically necessary,966
+KS,18558,"Other, not explained",45247
+KS,18558,Patient not covered on that date,2373
+KS,18558,Service not covered by the plan,9059
+KS,34368,Administrative error,154385
+KS,34368,Benefit limit reached,86158
+KS,34368,No prior authorization or referral,192498
+KS,34368,Not medically necessary,176002
+KS,34368,"Other, not explained",162509
+KS,34368,Patient not covered on that date,36354
+KS,34368,Service not covered by the plan,182854
+KS,43490,Administrative error,16426
+KS,43490,Benefit limit reached,301
+KS,43490,Experimental or cosmetic,104
+KS,43490,No prior authorization or referral,2120
+KS,43490,"Other, not explained",3016
+KS,43490,Patient not covered on that date,126
+KS,43490,Service not covered by the plan,1288
+KS,94248,Administrative error,3597
+KS,94248,No prior authorization or referral,887
+KS,94248,Not medically necessary,741
+KS,94248,"Other, not explained",8728
+KS,94248,Patient not covered on that date,2435
+KS,94248,Service not covered by the plan,1956
+KS,94968,Administrative error,33236
+KS,94968,Experimental or cosmetic,12
+KS,94968,No prior authorization or referral,36895
+KS,94968,Not medically necessary,55
+KS,94968,"Other, not explained",64682
+KS,94968,Patient not covered on that date,52871
+KS,94968,Service not covered by the plan,36720
+LA,19636,Administrative error,193716
+LA,19636,Experimental or cosmetic,276
+LA,19636,No prior authorization or referral,6309
+LA,19636,Not medically necessary,876
+LA,19636,"Other, not explained",881900
+LA,19636,Patient not covered on that date,107208
+LA,19636,Service not covered by the plan,93828
+LA,69842,Administrative error,73920
+LA,69842,No prior authorization or referral,45961
+LA,69842,Not medically necessary,36
+LA,69842,"Other, not explained",110235
+LA,69842,Patient not covered on that date,91144
+LA,69842,Service not covered by the plan,60768
+LA,90787,Administrative error,118088
+LA,90787,Benefit limit reached,58664
+LA,90787,No prior authorization or referral,115422
+LA,90787,Not medically necessary,100097
+LA,90787,"Other, not explained",103580
+LA,90787,Patient not covered on that date,37812
+LA,90787,Service not covered by the plan,125187
+LA,97176,Administrative error,32213
+LA,97176,Experimental or cosmetic,386
+LA,97176,No prior authorization or referral,1068
+LA,97176,Not medically necessary,268
+LA,97176,"Other, not explained",119093
+LA,97176,Patient not covered on that date,19671
+LA,97176,Service not covered by the plan,10760
+MI,15560,Administrative error,36350
+MI,15560,Benefit limit reached,989
+MI,15560,Experimental or cosmetic,776
+MI,15560,No prior authorization or referral,17976
+MI,15560,Not medically necessary,6311
+MI,15560,"Other, not explained",50014
+MI,15560,Patient not covered on that date,38334
+MI,15560,Service not covered by the plan,156470
+MI,29698,Administrative error,764
+MI,29698,No prior authorization or referral,14
+MI,29698,"Other, not explained",1520
+MI,29698,Service not covered by the plan,182
+MI,58594,Administrative error,73128
+MI,58594,Benefit limit reached,49597
+MI,58594,No prior authorization or referral,107296
+MI,58594,Not medically necessary,97233
+MI,58594,"Other, not explained",123914
+MI,58594,Patient not covered on that date,56294
+MI,58594,Service not covered by the plan,181156
+MI,71667,Administrative error,35206
+MI,71667,Benefit limit reached,49
+MI,71667,No prior authorization or referral,24132
+MI,71667,"Other, not explained",57825
+MI,71667,Patient not covered on that date,48992
+MI,71667,Service not covered by the plan,37850
+MI,74917,Benefit limit reached,57
+MI,74917,No prior authorization or referral,655
+MI,74917,"Other, not explained",20041
+MI,74917,Patient not covered on that date,2872
+MI,74917,Service not covered by the plan,128
+MI,77739,Administrative error,5250
+MI,77739,Benefit limit reached,25
+MI,77739,Experimental or cosmetic,132
+MI,77739,No prior authorization or referral,723
+MI,77739,"Other, not explained",1022
+MI,77739,Service not covered by the plan,447
+MI,98185,Administrative error,47109
+MI,98185,Experimental or cosmetic,184
+MI,98185,No prior authorization or referral,28043
+MI,98185,Not medically necessary,9427
+MI,98185,"Other, not explained",784780
+MI,98185,Patient not covered on that date,230778
+MI,98185,Service not covered by the plan,242053
+MO,34762,Administrative error,8148
+MO,34762,Experimental or cosmetic,12
+MO,34762,No prior authorization or referral,1614
+MO,34762,Not medically necessary,1399
+MO,34762,"Other, not explained",13713
+MO,34762,Patient not covered on that date,9193
+MO,34762,Service not covered by the plan,4785
+MO,53461,Administrative error,31402
+MO,53461,Benefit limit reached,3467
+MO,53461,No prior authorization or referral,3913
+MO,53461,"Other, not explained",6620
+MO,53461,Patient not covered on that date,9331
+MO,53461,Service not covered by the plan,7506
+MO,69512,Administrative error,20182
+MO,69512,Benefit limit reached,455
+MO,69512,Experimental or cosmetic,204
+MO,69512,No prior authorization or referral,1985
+MO,69512,"Other, not explained",2455
+MO,69512,Patient not covered on that date,46
+MO,69512,Service not covered by the plan,370
+MO,95426,Administrative error,35196
+MO,95426,Benefit limit reached,317
+MO,95426,No prior authorization or referral,38512
+MO,95426,Not medically necessary,24
+MO,95426,"Other, not explained",79168
+MO,95426,Patient not covered on that date,53279
+MO,95426,Service not covered by the plan,36041
+MO,99723,Administrative error,228529
+MO,99723,Benefit limit reached,132805
+MO,99723,No prior authorization or referral,271306
+MO,99723,Not medically necessary,249435
+MO,99723,"Other, not explained",229902
+MO,99723,Patient not covered on that date,74565
+MO,99723,Service not covered by the plan,306124
+MS,90714,Administrative error,154741
+MS,90714,Benefit limit reached,84256
+MS,90714,No prior authorization or referral,138342
+MS,90714,Not medically necessary,119594
+MS,90714,"Other, not explained",167230
+MS,90714,Patient not covered on that date,99035
+MS,90714,Service not covered by the plan,169476
+MS,97560,Administrative error,12150
+MS,97560,Benefit limit reached,45
+MS,97560,No prior authorization or referral,12422
+MS,97560,"Other, not explained",35732
+MS,97560,Patient not covered on that date,17128
+MS,97560,Service not covered by the plan,12191
+MT,30751,Administrative error,77150
+MT,30751,Benefit limit reached,1366
+MT,30751,Experimental or cosmetic,1035
+MT,30751,No prior authorization or referral,13445
+MT,30751,Not medically necessary,14302
+MT,30751,"Other, not explained",112641
+MT,30751,Patient not covered on that date,9395
+MT,30751,Service not covered by the plan,42170
+MT,32225,No prior authorization or referral,3380
+MT,32225,"Other, not explained",28595
+MT,32225,Patient not covered on that date,31
+MT,32225,Service not covered by the plan,697
+NC,11512,Administrative error,494656
+NC,11512,Benefit limit reached,116120
+NC,11512,Experimental or cosmetic,365
+NC,11512,No prior authorization or referral,328932
+NC,11512,Not medically necessary,10160
+NC,11512,"Other, not explained",1878313
+NC,11512,Patient not covered on that date,393015
+NC,11512,Service not covered by the plan,726642
+NC,17414,Administrative error,62440
+NC,17414,Benefit limit reached,72794
+NC,17414,No prior authorization or referral,50390
+NC,17414,"Other, not explained",32336
+NC,17414,Patient not covered on that date,16493
+NC,17414,Service not covered by the plan,58494
+NC,54332,Administrative error,37187
+NC,54332,Benefit limit reached,92
+NC,54332,No prior authorization or referral,38923
+NC,54332,Not medically necessary,72
+NC,54332,"Other, not explained",144999
+NC,54332,Patient not covered on that date,46337
+NC,54332,Service not covered by the plan,44038
+NC,69803,Administrative error,5282
+NC,69803,Benefit limit reached,44
+NC,69803,Experimental or cosmetic,62
+NC,69803,No prior authorization or referral,829
+NC,69803,"Other, not explained",1923
+NC,69803,Service not covered by the plan,1157
+NC,77264,Administrative error,159071
+NC,77264,Benefit limit reached,104682
+NC,77264,No prior authorization or referral,230410
+NC,77264,Not medically necessary,210095
+NC,77264,"Other, not explained",160601
+NC,77264,Patient not covered on that date,86847
+NC,77264,Service not covered by the plan,230982
+ND,37160,Benefit limit reached,14
+ND,37160,Experimental or cosmetic,294
+ND,37160,No prior authorization or referral,585
+ND,37160,Not medically necessary,459
+ND,37160,"Other, not explained",40085
+ND,37160,Patient not covered on that date,14
+ND,37160,Service not covered by the plan,213
+ND,73751,Administrative error,5690
+ND,73751,Benefit limit reached,534
+ND,73751,No prior authorization or referral,661
+ND,73751,"Other, not explained",1159
+ND,73751,Patient not covered on that date,2438
+ND,73751,Service not covered by the plan,795
+ND,89364,Benefit limit reached,1147
+ND,89364,Experimental or cosmetic,74
+ND,89364,No prior authorization or referral,395
+ND,89364,Not medically necessary,58
+ND,89364,"Other, not explained",15873
+ND,89364,Patient not covered on that date,149
+ND,89364,Service not covered by the plan,1882
+NE,20305,Administrative error,30624
+NE,20305,Benefit limit reached,1813
+NE,20305,No prior authorization or referral,1910
+NE,20305,"Other, not explained",3500
+NE,20305,Patient not covered on that date,7086
+NE,20305,Service not covered by the plan,5113
+NE,29678,Administrative error,46287
+NE,29678,Benefit limit reached,1554
+NE,29678,Experimental or cosmetic,947
+NE,29678,No prior authorization or referral,6600
+NE,29678,Not medically necessary,283
+NE,29678,"Other, not explained",6665
+NE,29678,Patient not covered on that date,4303
+NE,29678,Service not covered by the plan,12366
+NE,57424,Administrative error,2074
+NE,57424,Benefit limit reached,26
+NE,57424,No prior authorization or referral,280
+NE,57424,"Other, not explained",604
+NE,57424,Service not covered by the plan,60
+NE,73102,Administrative error,3755
+NE,73102,Benefit limit reached,72
+NE,73102,No prior authorization or referral,4577
+NE,73102,"Other, not explained",9254
+NE,73102,Patient not covered on that date,2147
+NE,73102,Service not covered by the plan,4644
+NH,13219,No prior authorization or referral,459
+NH,13219,Not medically necessary,21
+NH,13219,"Other, not explained",3055
+NH,96751,Administrative error,10456
+NH,96751,Benefit limit reached,2315
+NH,96751,Experimental or cosmetic,29
+NH,96751,No prior authorization or referral,18171
+NH,96751,Not medically necessary,1182
+NH,96751,"Other, not explained",19081
+NH,96751,Patient not covered on that date,233
+NH,96751,Service not covered by the plan,39838
+OH,29341,Administrative error,113243
+OH,29341,Benefit limit reached,113684
+OH,29341,Experimental or cosmetic,877
+OH,29341,No prior authorization or referral,62385
+OH,29341,Not medically necessary,59
+OH,29341,"Other, not explained",22925
+OH,29341,Patient not covered on that date,2935
+OH,29341,Service not covered by the plan,17104
+OH,31981,"Other, not explained",345
+OH,33931,Administrative error,29676
+OH,33931,Benefit limit reached,331
+OH,33931,No prior authorization or referral,26775
+OH,33931,Not medically necessary,33
+OH,33931,"Other, not explained",59011
+OH,33931,Patient not covered on that date,47239
+OH,33931,Service not covered by the plan,34399
+OH,41047,Administrative error,153270
+OH,41047,Benefit limit reached,72496
+OH,41047,No prior authorization or referral,180856
+OH,41047,Not medically necessary,155530
+OH,41047,"Other, not explained",121438
+OH,41047,Patient not covered on that date,41669
+OH,41047,Service not covered by the plan,185707
+OH,45845,Administrative error,34913
+OH,45845,Benefit limit reached,23662
+OH,45845,Experimental or cosmetic,373
+OH,45845,No prior authorization or referral,11054
+OH,45845,Not medically necessary,17
+OH,45845,"Other, not explained",7513
+OH,45845,Patient not covered on that date,226
+OH,45845,Service not covered by the plan,2540
+OH,52664,Administrative error,2495
+OH,52664,Benefit limit reached,23
+OH,52664,No prior authorization or referral,13663
+OH,52664,Not medically necessary,4961
+OH,52664,"Other, not explained",33230
+OH,52664,Patient not covered on that date,7966
+OH,52664,Service not covered by the plan,2914
+OK,45480,Administrative error,7173
+OK,45480,Benefit limit reached,22
+OK,45480,No prior authorization or referral,6782
+OK,45480,"Other, not explained",14698
+OK,45480,Patient not covered on that date,12898
+OK,45480,Service not covered by the plan,6129
+OK,62505,Administrative error,108709
+OK,62505,Benefit limit reached,84666
+OK,62505,No prior authorization or referral,148879
+OK,62505,Not medically necessary,135177
+OK,62505,"Other, not explained",110157
+OK,62505,Patient not covered on that date,57112
+OK,62505,Service not covered by the plan,158577
+OK,87571,Administrative error,496726
+OK,87571,Benefit limit reached,4373
+OK,87571,Experimental or cosmetic,3688
+OK,87571,No prior authorization or referral,176075
+OK,87571,Not medically necessary,106312
+OK,87571,"Other, not explained",792430
+OK,87571,Patient not covered on that date,203103
+OK,87571,Service not covered by the plan,356720
+OK,98905,Administrative error,4477
+OK,98905,Benefit limit reached,100
+OK,98905,No prior authorization or referral,3756
+OK,98905,Not medically necessary,26
+OK,98905,"Other, not explained",39571
+OK,98905,Patient not covered on that date,10317
+OK,98905,Service not covered by the plan,1509
+SC,26065,Administrative error,252367
+SC,26065,Benefit limit reached,412604
+SC,26065,Experimental or cosmetic,3535
+SC,26065,No prior authorization or referral,154202
+SC,26065,Not medically necessary,3743
+SC,26065,"Other, not explained",973360
+SC,26065,Patient not covered on that date,288303
+SC,26065,Service not covered by the plan,184515
+SC,33764,Administrative error,10798
+SC,33764,No prior authorization or referral,22201
+SC,33764,Not medically necessary,13
+SC,33764,"Other, not explained",65930
+SC,33764,Patient not covered on that date,33760
+SC,33764,Service not covered by the plan,24752
+SC,33863,Administrative error,6759
+SC,33863,Benefit limit reached,3423
+SC,33863,No prior authorization or referral,1827
+SC,33863,Not medically necessary,3647
+SC,33863,"Other, not explained",4648
+SC,33863,Patient not covered on that date,1542
+SC,33863,Service not covered by the plan,358
+SC,73107,Administrative error,14416
+SC,73107,Benefit limit reached,13977
+SC,73107,No prior authorization or referral,9569
+SC,73107,"Other, not explained",7098
+SC,73107,Patient not covered on that date,5708
+SC,73107,Service not covered by the plan,10604
+SC,79222,Administrative error,194213
+SC,79222,Benefit limit reached,103201
+SC,79222,No prior authorization or referral,226833
+SC,79222,Not medically necessary,212176
+SC,79222,"Other, not explained",177524
+SC,79222,Patient not covered on that date,69892
+SC,79222,Service not covered by the plan,212105
+SD,31195,Benefit limit reached,29
+SD,31195,Experimental or cosmetic,15
+SD,31195,No prior authorization or referral,354
+SD,31195,Not medically necessary,177
+SD,31195,"Other, not explained",15669
+SD,31195,Patient not covered on that date,177
+SD,31195,Service not covered by the plan,1675
+SD,50305,Administrative error,14421
+SD,50305,Benefit limit reached,8122
+SD,50305,Experimental or cosmetic,546
+SD,50305,No prior authorization or referral,4705
+SD,50305,Not medically necessary,1786
+SD,50305,"Other, not explained",32487
+SD,50305,Patient not covered on that date,1572
+SD,50305,Service not covered by the plan,2220
+SD,60536,Administrative error,3189
+SD,60536,No prior authorization or referral,17
+SD,60536,"Other, not explained",43
+SD,60536,Service not covered by the plan,237
+TN,14002,Administrative error,795214
+TN,14002,Benefit limit reached,13504
+TN,14002,Experimental or cosmetic,4695
+TN,14002,No prior authorization or referral,171823
+TN,14002,Not medically necessary,336
+TN,14002,"Other, not explained",52262
+TN,14002,Patient not covered on that date,4228
+TN,14002,Service not covered by the plan,337324
+TN,23552,Administrative error,192709
+TN,23552,Benefit limit reached,1376
+TN,23552,Experimental or cosmetic,1846
+TN,23552,No prior authorization or referral,12493
+TN,23552,Not medically necessary,135
+TN,23552,"Other, not explained",32664
+TN,23552,Patient not covered on that date,474
+TN,23552,Service not covered by the plan,6049
+TN,29854,Administrative error,669
+TN,29854,Benefit limit reached,89
+TN,29854,No prior authorization or referral,114
+TN,29854,Service not covered by the plan,72
+TN,69443,Administrative error,8978
+TN,69443,Benefit limit reached,280
+TN,69443,No prior authorization or referral,12605
+TN,69443,"Other, not explained",26236
+TN,69443,Patient not covered on that date,7969
+TN,69443,Service not covered by the plan,9995
+TN,70111,Administrative error,197789
+TN,70111,Benefit limit reached,124572
+TN,70111,No prior authorization or referral,207867
+TN,70111,Not medically necessary,175276
+TN,70111,"Other, not explained",253535
+TN,70111,Patient not covered on that date,149310
+TN,70111,Service not covered by the plan,241738
+TX,11718,Administrative error,178
+TX,11718,No prior authorization or referral,1467
+TX,11718,Not medically necessary,12
+TX,11718,"Other, not explained",4690
+TX,11718,Patient not covered on that date,1125
+TX,11718,Service not covered by the plan,4083
+TX,20069,Administrative error,344506
+TX,20069,Benefit limit reached,3692
+TX,20069,Experimental or cosmetic,2704
+TX,20069,No prior authorization or referral,24531
+TX,20069,Not medically necessary,233
+TX,20069,"Other, not explained",88914
+TX,20069,Patient not covered on that date,675
+TX,20069,Service not covered by the plan,7855
+TX,27248,Administrative error,39475
+TX,27248,Benefit limit reached,817
+TX,27248,Experimental or cosmetic,224
+TX,27248,No prior authorization or referral,151404
+TX,27248,Not medically necessary,3394
+TX,27248,"Other, not explained",896889
+TX,27248,Patient not covered on that date,128072
+TX,27248,Service not covered by the plan,680185
+TX,29418,Administrative error,660421
+TX,29418,Benefit limit reached,391317
+TX,29418,No prior authorization or referral,821963
+TX,29418,Not medically necessary,789583
+TX,29418,"Other, not explained",645086
+TX,29418,Patient not covered on that date,156457
+TX,29418,Service not covered by the plan,880074
+TX,33602,Administrative error,3408485
+TX,33602,Benefit limit reached,12411
+TX,33602,Experimental or cosmetic,2955
+TX,33602,No prior authorization or referral,1319270
+TX,33602,Not medically necessary,596015
+TX,33602,"Other, not explained",9136693
+TX,33602,Patient not covered on that date,1859860
+TX,33602,Service not covered by the plan,2759544
+TX,34826,Benefit limit reached,391
+TX,34826,No prior authorization or referral,127
+TX,34826,"Other, not explained",10350
+TX,34826,Patient not covered on that date,274
+TX,40220,Administrative error,249189
+TX,40220,Benefit limit reached,1441
+TX,40220,Experimental or cosmetic,78
+TX,40220,No prior authorization or referral,351164
+TX,40220,Not medically necessary,206
+TX,40220,"Other, not explained",724747
+TX,40220,Patient not covered on that date,465718
+TX,40220,Service not covered by the plan,348798
+TX,45786,Administrative error,59198
+TX,45786,Benefit limit reached,100158
+TX,45786,Experimental or cosmetic,23024
+TX,45786,No prior authorization or referral,86682
+TX,45786,Not medically necessary,208648
+TX,45786,"Other, not explained",51463
+TX,45786,Patient not covered on that date,39518
+TX,45786,Service not covered by the plan,14006
+TX,47501,Administrative error,9570
+TX,47501,Benefit limit reached,26
+TX,47501,Experimental or cosmetic,51
+TX,47501,No prior authorization or referral,25494
+TX,47501,Not medically necessary,1652
+TX,47501,"Other, not explained",49752
+TX,47501,Patient not covered on that date,202
+TX,47501,Service not covered by the plan,26884
+TX,63251,Administrative error,48782
+TX,63251,Benefit limit reached,16
+TX,63251,No prior authorization or referral,3580
+TX,63251,"Other, not explained",6460
+TX,63251,Service not covered by the plan,136
+TX,71837,Administrative error,1437
+TX,71837,Benefit limit reached,389
+TX,71837,Experimental or cosmetic,3959
+TX,71837,No prior authorization or referral,28018
+TX,71837,"Other, not explained",188149
+TX,71837,Patient not covered on that date,112395
+TX,71837,Service not covered by the plan,24404
+TX,87226,Administrative error,325310
+TX,87226,Benefit limit reached,256414
+TX,87226,No prior authorization or referral,636987
+TX,87226,Not medically necessary,566109
+TX,87226,"Other, not explained",381082
+TX,87226,Patient not covered on that date,107934
+TX,87226,Service not covered by the plan,514314
+UT,22013,Administrative error,1097
+UT,22013,Benefit limit reached,12
+UT,22013,No prior authorization or referral,673
+UT,22013,Not medically necessary,25
+UT,22013,"Other, not explained",36952
+UT,22013,Service not covered by the plan,3283
+UT,34541,Administrative error,40
+UT,34541,"Other, not explained",1120
+UT,42261,Administrative error,43688
+UT,42261,Benefit limit reached,54059
+UT,42261,Experimental or cosmetic,1693
+UT,42261,No prior authorization or referral,21295
+UT,42261,Not medically necessary,2918
+UT,42261,"Other, not explained",48270
+UT,42261,Patient not covered on that date,8754
+UT,42261,Service not covered by the plan,31762
+UT,68781,Administrative error,244073
+UT,68781,Benefit limit reached,26619
+UT,68781,Experimental or cosmetic,9122
+UT,68781,No prior authorization or referral,45435
+UT,68781,Not medically necessary,11922
+UT,68781,"Other, not explained",1392804
+UT,68781,Patient not covered on that date,112898
+UT,68781,Service not covered by the plan,220037
+UT,98113,"Other, not explained",195
+UT,98113,Patient not covered on that date,11
+WI,20173,Administrative error,4692
+WI,20173,Benefit limit reached,2995
+WI,20173,Experimental or cosmetic,41
+WI,20173,No prior authorization or referral,1809
+WI,20173,Not medically necessary,554
+WI,20173,"Other, not explained",9698
+WI,20173,Patient not covered on that date,2734
+WI,20173,Service not covered by the plan,6397
+WI,37833,Administrative error,96716
+WI,37833,Benefit limit reached,104
+WI,37833,Experimental or cosmetic,54
+WI,37833,No prior authorization or referral,5277
+WI,37833,Not medically necessary,38
+WI,37833,"Other, not explained",829
+WI,37833,Patient not covered on that date,113
+WI,37833,Service not covered by the plan,6552
+WI,38166,Administrative error,12535
+WI,38166,Experimental or cosmetic,123
+WI,38166,No prior authorization or referral,1855
+WI,38166,Not medically necessary,1942
+WI,38166,"Other, not explained",189220
+WI,38166,Patient not covered on that date,2555
+WI,38166,Service not covered by the plan,2587
+WI,38345,Administrative error,36725
+WI,38345,Benefit limit reached,113
+WI,38345,No prior authorization or referral,10453
+WI,38345,"Other, not explained",78756
+WI,38345,Patient not covered on that date,42142
+WI,38345,Service not covered by the plan,17448
+WI,57845,Administrative error,28331
+WI,57845,Benefit limit reached,2721
+WI,57845,No prior authorization or referral,2598
+WI,57845,"Other, not explained",5198
+WI,57845,Patient not covered on that date,13224
+WI,57845,Service not covered by the plan,6799
+WI,58326,Administrative error,1860
+WI,58326,No prior authorization or referral,2076
+WI,58326,"Other, not explained",23176
+WI,58326,Patient not covered on that date,4740
+WI,58326,Service not covered by the plan,3518
+WI,80180,Administrative error,5492
+WI,80180,Benefit limit reached,29
+WI,80180,No prior authorization or referral,24726
+WI,80180,Not medically necessary,12
+WI,80180,"Other, not explained",48462
+WI,80180,Patient not covered on that date,17540
+WI,80180,Service not covered by the plan,23846
+WI,81413,Administrative error,24392
+WI,81413,Benefit limit reached,44647
+WI,81413,Experimental or cosmetic,11
+WI,81413,No prior authorization or referral,396
+WI,81413,Not medically necessary,1234
+WI,81413,"Other, not explained",36569
+WI,81413,Patient not covered on that date,77
+WI,81413,Service not covered by the plan,10090
+WI,86584,Administrative error,27676
+WI,86584,Benefit limit reached,1826
+WI,86584,No prior authorization or referral,6644
+WI,86584,Not medically necessary,36
+WI,86584,"Other, not explained",3662
+WI,86584,Patient not covered on that date,5927
+WI,86584,Service not covered by the plan,11607
+WI,87416,Administrative error,190828
+WI,87416,Benefit limit reached,143999
+WI,87416,No prior authorization or referral,46340
+WI,87416,Not medically necessary,44
+WI,87416,"Other, not explained",219517
+WI,87416,Patient not covered on that date,38398
+WI,87416,Service not covered by the plan,69080
+WI,94529,Administrative error,1081
+WI,94529,No prior authorization or referral,2035
+WI,94529,"Other, not explained",22267
+WI,94529,Patient not covered on that date,2889
+WI,94529,Service not covered by the plan,4178
+WV,31274,Administrative error,172
+WV,31274,Benefit limit reached,2202
+WV,31274,Experimental or cosmetic,653
+WV,31274,No prior authorization or referral,5715
+WV,31274,Not medically necessary,18717
+WV,31274,"Other, not explained",292561
+WV,31274,Patient not covered on that date,23440
+WV,31274,Service not covered by the plan,14382
+WY,11269,Administrative error,216678
+WY,11269,Benefit limit reached,16312
+WY,11269,Experimental or cosmetic,2657
+WY,11269,No prior authorization or referral,18062
+WY,11269,Not medically necessary,2364
+WY,11269,"Other, not explained",19463
+WY,11269,Patient not covered on that date,45532
+WY,11269,Service not covered by the plan,80859
+WY,49714,Administrative error,3358
+WY,49714,Benefit limit reached,55
+WY,49714,No prior authorization or referral,4868
+WY,49714,"Other, not explained",8163
+WY,49714,Patient not covered on that date,1604
+WY,49714,Service not covered by the plan,3209

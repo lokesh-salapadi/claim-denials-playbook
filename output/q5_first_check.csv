@@ -1,0 +1,124 @@
+state,issuer,received,denied,pct_denied,top_checkable_reason,pct_of_reasons,check_first
+AK,"Moda Health Plan, Inc.",132295,20076,15.2,Administrative error,32.4,"Scrub for duplicates, missing fields, late filing and code mismatches"
+AK,Premera Blue Cross Blue Shield of Alaska,858526,225470,26.3,No prior authorization or referral,6.6,Confirm the authorization or referral number is on file before the visit
+AL,Blue Cross and Blue Shield of Alabama,18712886,3008219,16.1,Administrative error,25.5,"Scrub for duplicates, missing fields, late filing and code mismatches"
+AL,Celtic Insurance Company,4297407,487433,11.3,No prior authorization or referral,20.4,Confirm the authorization or referral number is on file before the visit
+AL,UnitedHealthcare Insurance Company,5388247,1120917,20.8,Administrative error,26.8,"Scrub for duplicates, missing fields, late filing and code mismatches"
+AR,"HMO Partners, Inc.",1800143,297161,16.5,Administrative error,22.4,"Scrub for duplicates, missing fields, late filing and code mismatches"
+AR,"QCA Health Plan, Inc.",3263861,286478,8.8,No prior authorization or referral,18.7,Confirm the authorization or referral number is on file before the visit
+AR,"USAble HMO, Inc.",1787131,283918,15.9,Administrative error,23.2,"Scrub for duplicates, missing fields, late filing and code mismatches"
+AR,USAble Mutual Insurance Company,3803008,570178,15.0,Administrative error,26.9,"Scrub for duplicates, missing fields, late filing and code mismatches"
+AZ,"Blue Cross and Blue Shield of Arizona, Inc.",802431,116772,14.6,Administrative error,22.6,"Scrub for duplicates, missing fields, late filing and code mismatches"
+AZ,"Health Net of Arizona, Inc.",4767071,518619,10.9,No prior authorization or referral,21.6,Confirm the authorization or referral number is on file before the visit
+AZ,"Imperial Insurance Companies, Inc.",8920,4472,50.1,Patient not covered on that date,3.6,Run an eligibility check the day before and the day of service
+AZ,"Oscar Health Plan, Inc.",387568,69003,17.8,Administrative error,36.9,"Scrub for duplicates, missing fields, late filing and code mismatches"
+AZ,"UnitedHealthcare of Arizona, Inc.",3020935,740183,24.5,Administrative error,22.2,"Scrub for duplicates, missing fields, late filing and code mismatches"
+DE,"AmeriHealth Caritas VIP Next, Inc.",217706,63845,29.3,Patient not covered on that date,15.0,Run an eligibility check the day before and the day of service
+DE,Highmark BCBSD Inc.,1993680,385536,19.3,Patient not covered on that date,7.0,Run an eligibility check the day before and the day of service
+FL,"AmeriHealth Caritas Florida, Inc.",1308880,233629,17.8,Administrative error,17.8,"Scrub for duplicates, missing fields, late filing and code mismatches"
+FL,"AvMed, Inc.",731716,181070,24.7,No prior authorization or referral,11.1,Confirm the authorization or referral number is on file before the visit
+FL,Blue Cross and Blue Shield of Florida,23245355,3199676,13.8,Administrative error,27.7,"Scrub for duplicates, missing fields, late filing and code mismatches"
+FL,Capital Health Plan,466619,448953,96.2,Administrative error,73.3,"Scrub for duplicates, missing fields, late filing and code mismatches"
+FL,Centene Venture Company Florida,54211392,5291270,9.8,Administrative error,17.0,"Scrub for duplicates, missing fields, late filing and code mismatches"
+FL,"Health First Commercial Plans, Inc.",3448326,573724,16.6,Administrative error,11.3,"Scrub for duplicates, missing fields, late filing and code mismatches"
+FL,"Health Options, Inc.",39603773,6445991,16.3,Administrative error,34.6,"Scrub for duplicates, missing fields, late filing and code mismatches"
+FL,"Simply Healthcare Plans, Inc.",164215,18893,11.5,No prior authorization or referral,29.8,Confirm the authorization or referral number is on file before the visit
+FL,"UnitedHealthcare of Florida, Inc.",3350369,703125,21.0,Patient not covered on that date,19.5,Run an eligibility check the day before and the day of service
+HI,Hawaii Medical Service Association,773728,203127,26.3,Administrative error,16.4,"Scrub for duplicates, missing fields, late filing and code mismatches"
+IA,"Iowa Total Care, Inc.",309045,44021,14.2,Administrative error,20.7,"Scrub for duplicates, missing fields, late filing and code mismatches"
+IA,Oscar Insurance Company,696332,122005,17.5,Administrative error,66.8,"Scrub for duplicates, missing fields, late filing and code mismatches"
+IA,"UnitedHealthcare Plan of the River Valley, Inc.",19811,3163,16.0,No prior authorization or referral,16.2,Confirm the authorization or referral number is on file before the visit
+IA,"Wellmark Health Plan of Iowa, Inc.",4133789,745842,18.0,Administrative error,19.7,"Scrub for duplicates, missing fields, late filing and code mismatches"
+IN,Coordinated Care Corporation Indiana,5737575,671270,11.7,No prior authorization or referral,23.1,Confirm the authorization or referral number is on file before the visit
+IN,UnitedHealthcare Insurance Company,47314,8176,17.3,No prior authorization or referral,22.3,Confirm the authorization or referral number is on file before the visit
+KS,Blue Cross and Blue Shield of Kansas City,51789,9939,19.2,Administrative error,19.6,"Scrub for duplicates, missing fields, late filing and code mismatches"
+KS,"Blue Cross and Blue Shield of Kansas, Inc.",915626,89937,9.8,Administrative error,15.7,"Scrub for duplicates, missing fields, late filing and code mismatches"
+KS,Celtic Insurance Company,5464648,621666,11.4,No prior authorization or referral,19.4,Confirm the authorization or referral number is on file before the visit
+KS,Oscar Insurance Company,363667,65133,17.9,Administrative error,70.3,"Scrub for duplicates, missing fields, late filing and code mismatches"
+KS,UnitedHealthcare Insurance Company,836787,182857,21.9,Patient not covered on that date,23.6,Run an eligibility check the day before and the day of service
+LA,"Ambetter Health of Louisiana, Inc.",3212572,399109,12.4,Administrative error,17.9,"Scrub for duplicates, missing fields, late filing and code mismatches"
+LA,"HMO Louisiana, Inc.",6629761,1360028,20.5,Administrative error,15.1,"Scrub for duplicates, missing fields, late filing and code mismatches"
+LA,Louisiana Health Service & Indemnity Company,1039874,186882,18.0,Administrative error,17.6,"Scrub for duplicates, missing fields, late filing and code mismatches"
+LA,UnitedHealthcare Insurance Company,1589958,382768,24.1,Patient not covered on that date,23.9,Run an eligibility check the day before and the day of service
+MI,Blue Care Network of Michigan,4036228,1248675,30.9,Patient not covered on that date,17.2,Run an eligibility check the day before and the day of service
+MI,Blue Cross Blue Shield of Michigan Mutual Insurance Company,2038431,248492,12.2,Patient not covered on that date,12.5,Run an eligibility check the day before and the day of service
+MI,McLaren Health Plan Community,113587,23730,20.9,Patient not covered on that date,12.1,Run an eligibility check the day before and the day of service
+MI,"Meridian Health Plan of Michigan, Inc.",6167595,929455,15.1,No prior authorization or referral,15.6,Confirm the authorization or referral number is on file before the visit
+MI,Oscar Insurance Company,129931,23592,18.2,Administrative error,69.1,"Scrub for duplicates, missing fields, late filing and code mismatches"
+MI,Priority Health,3223624,243454,7.6,Administrative error,30.8,"Scrub for duplicates, missing fields, late filing and code mismatches"
+MI,"UnitedHealthcare Community Plan, Inc.",1035928,250592,24.2,Patient not covered on that date,24.0,Run an eligibility check the day before and the day of service
+MO,Blue Cross and Blue Shield of Kansas City,106513,26133,24.5,Patient not covered on that date,23.7,Run an eligibility check the day before and the day of service
+MO,Celtic Insurance Company,9025006,981732,10.9,No prior authorization or referral,18.2,Confirm the authorization or referral number is on file before the visit
+MO,Medica Insurance Company,621628,127628,20.5,Administrative error,50.5,"Scrub for duplicates, missing fields, late filing and code mismatches"
+MO,Oscar Insurance Company,352178,64953,18.4,Administrative error,78.5,"Scrub for duplicates, missing fields, late filing and code mismatches"
+MO,UnitedHealthcare Insurance Company,1145171,220146,19.2,Patient not covered on that date,22.0,Run an eligibility check the day before and the day of service
+MS,Ambetter of Magnolia Inc.,9807139,1048108,10.7,Administrative error,16.6,"Scrub for duplicates, missing fields, late filing and code mismatches"
+MS,"UnitedHealthcare of Mississippi, Inc.",431692,93567,21.7,Patient not covered on that date,19.1,Run an eligibility check the day before and the day of service
+MT,Blue Cross and Blue Shield of Montana,1681481,219509,13.1,Administrative error,28.4,"Scrub for duplicates, missing fields, late filing and code mismatches"
+MT,Montana Health Cooperative,858133,103510,12.1,No prior authorization or referral,10.3,Confirm the authorization or referral number is on file before the visit
+NC,Ambetter of North Carolina Inc.,5831495,708961,12.2,No prior authorization or referral,19.5,Confirm the authorization or referral number is on file before the visit
+NC,"AmeriHealth Caritas North Carolina, Inc.",1126165,294759,26.2,Administrative error,21.3,"Scrub for duplicates, missing fields, late filing and code mismatches"
+NC,Blue Cross and Blue Shield of NC,20910323,4465115,21.4,Administrative error,12.5,"Scrub for duplicates, missing fields, late filing and code mismatches"
+NC,"Oscar Health Plan of North Carolina, Inc",198147,25387,12.8,Administrative error,56.8,"Scrub for duplicates, missing fields, late filing and code mismatches"
+NC,"UnitedHealthcare of North Carolina, Inc",1618011,363243,22.4,Patient not covered on that date,14.9,Run an eligibility check the day before and the day of service
+ND,Blue Cross Blue Shield of North Dakota,768234,54706,7.1,No prior authorization or referral,1.4,Confirm the authorization or referral number is on file before the visit
+ND,Medica Health Plans,131657,31275,23.8,Administrative error,50.5,"Scrub for duplicates, missing fields, late filing and code mismatches"
+ND,Sanford Health Plan,658078,19805,3.0,No prior authorization or referral,2.0,Confirm the authorization or referral number is on file before the visit
+NE,Blue Cross and Blue Shield of Nebraska,800496,106584,13.3,Administrative error,58.6,"Scrub for duplicates, missing fields, late filing and code mismatches"
+NE,Medica Insurance Company,957841,180971,18.9,Administrative error,61.2,"Scrub for duplicates, missing fields, late filing and code mismatches"
+NE,Oscar Insurance Company,90024,15381,17.1,Administrative error,68.1,"Scrub for duplicates, missing fields, late filing and code mismatches"
+NE,UnitedHealthcare Insurance Company,111020,22396,20.2,No prior authorization or referral,18.7,Confirm the authorization or referral number is on file before the visit
+NH,"Boston Medical Center Health Plan, Inc.",25401,3681,14.5,No prior authorization or referral,13.0,Confirm the authorization or referral number is on file before the visit
+NH,"Matthew Thornton Health Plan, Inc.",1847031,123552,6.7,No prior authorization or referral,19.9,Confirm the authorization or referral number is on file before the visit
+OH,Buckeye Community Health Plan,5038090,603488,12.0,No prior authorization or referral,19.9,Confirm the authorization or referral number is on file before the visit
+OH,Oscar Buckeye State Insurance Corp.,1418723,266043,18.8,Administrative error,34.0,"Scrub for duplicates, missing fields, late filing and code mismatches"
+OH,Oscar Insurance Corporation of Ohio,525807,75554,14.4,Administrative error,43.5,"Scrub for duplicates, missing fields, late filing and code mismatches"
+OH,"Summa Insurance Company, Inc.",280927,68759,24.5,No prior authorization or referral,20.9,Confirm the authorization or referral number is on file before the visit
+OH,"UnitedHealthcare of Ohio, Inc.",777740,185791,23.9,Patient not covered on that date,23.9,Run an eligibility check the day before and the day of service
+OK,Blue Cross Blue Shield of Oklahoma,8322507,1517965,18.2,Administrative error,23.2,"Scrub for duplicates, missing fields, late filing and code mismatches"
+OK,Celtic Insurance Company,3408448,458772,13.5,No prior authorization or referral,18.5,Confirm the authorization or referral number is on file before the visit
+OK,CommunityCare HMO Inc.,361548,55848,15.4,Patient not covered on that date,17.3,Run an eligibility check the day before and the day of service
+OK,"UnitedHealthcare of Oklahoma, Inc.",256410,65121,25.4,Patient not covered on that date,27.0,Run an eligibility check the day before and the day of service
+SC,"Absolute Total Care, Inc",8972863,1027842,11.5,No prior authorization or referral,19.0,Confirm the authorization or referral number is on file before the visit
+SC,Blue Cross and Blue Shield of South Carolina,12784342,2323759,18.2,Patient not covered on that date,12.7,Run an eligibility check the day before and the day of service
+SC,InStil Health Insurance Company,107654,17786,16.5,Administrative error,30.4,"Scrub for duplicates, missing fields, late filing and code mismatches"
+SC,Select Health of South Carolina,243311,72807,29.9,Administrative error,23.5,"Scrub for duplicates, missing fields, late filing and code mismatches"
+SC,"UnitedHealthcare of South Carolina, Inc.",684686,131081,19.1,Patient not covered on that date,21.4,Run an eligibility check the day before and the day of service
+SD,"Avera Health Plans, Inc.",504170,17773,3.5,Administrative error,91.5,"Scrub for duplicates, missing fields, late filing and code mismatches"
+SD,Sanford Health Plan,728484,18341,2.5,No prior authorization or referral,2.0,Confirm the authorization or referral number is on file before the visit
+SD,Wellmark of South Dakota,382625,59024,15.4,Administrative error,21.9,"Scrub for duplicates, missing fields, late filing and code mismatches"
+TN,"Alliant Health Plans, Inc.",16162,973,6.0,Administrative error,70.9,"Scrub for duplicates, missing fields, late filing and code mismatches"
+TN,BlueCross BlueShield of Tennessee,7332457,1719613,23.5,Administrative error,57.6,"Scrub for duplicates, missing fields, late filing and code mismatches"
+TN,Celtic Insurance Company,9568351,1099147,11.5,No prior authorization or referral,15.4,Confirm the authorization or referral number is on file before the visit
+TN,Oscar Insurance Company,2681148,500557,18.7,Administrative error,77.8,"Scrub for duplicates, missing fields, late filing and code mismatches"
+TN,UnitedHealthcare Insurance Company,2608244,576337,22.1,No prior authorization or referral,19.1,Confirm the authorization or referral number is on file before the visit
+TX,Blue Cross Blue Shield of Texas,66055381,13945257,21.1,Administrative error,17.8,"Scrub for duplicates, missing fields, late filing and code mismatches"
+TX,Celtic Insurance Company,27614462,2698996,9.8,No prior authorization or referral,18.9,Confirm the authorization or referral number is on file before the visit
+TX,Community First Insurance Plans,233662,52198,22.3,Administrative error,82.7,"Scrub for duplicates, missing fields, late filing and code mismatches"
+TX,"Community Health Choice Texas, Inc.",41325,8668,21.0,No prior authorization or referral,12.7,Confirm the authorization or referral number is on file before the visit
+TX,"Community Health Choice, Inc.",7548024,1462532,19.4,No prior authorization or referral,8.0,Confirm the authorization or referral number is on file before the visit
+TX,"Imperial Insurance Companies, Inc.",26387,9707,36.8,Patient not covered on that date,2.5,Run an eligibility check the day before and the day of service
+TX,"Molina Healthcare of Texas, Inc.",1641248,391061,23.8,No prior authorization or referral,14.9,Confirm the authorization or referral number is on file before the visit
+TX,Oscar Insurance Company,5419297,829696,15.3,Administrative error,72.8,"Scrub for duplicates, missing fields, late filing and code mismatches"
+TX,"Sendero Health Plans, Inc.",1497780,336574,22.5,Patient not covered on that date,31.3,Run an eligibility check the day before and the day of service
+TX,Superior Health Plan,12404344,1556425,12.5,No prior authorization or referral,22.8,Confirm the authorization or referral number is on file before the visit
+TX,"UnitedHealthcare of Texas, Inc.",14133350,2570982,18.2,Patient not covered on that date,21.7,Run an eligibility check the day before and the day of service
+TX,Wellpoint Insurance Company,956506,113708,11.9,No prior authorization or referral,22.4,Confirm the authorization or referral number is on file before the visit
+UT,BridgeSpan Health Company,5902,1182,20.0,Administrative error,3.4,"Scrub for duplicates, missing fields, late filing and code mismatches"
+UT,Regence BlueCross BlueShield of Utah,389631,52771,13.5,Administrative error,2.6,"Scrub for duplicates, missing fields, late filing and code mismatches"
+UT,"SelectHealth, Inc.",10065963,1741801,17.3,Administrative error,11.8,"Scrub for duplicates, missing fields, late filing and code mismatches"
+UT,University of Utah Health Insurance Plans,911638,171878,18.9,Administrative error,20.6,"Scrub for duplicates, missing fields, late filing and code mismatches"
+WI,"Aspirus Health Plan, Inc.",375946,57728,15.4,Administrative error,48.2,"Scrub for duplicates, missing fields, late filing and code mismatches"
+WI,Common Ground Healthcare Cooperative,2611751,639167,24.5,Administrative error,26.9,"Scrub for duplicates, missing fields, late filing and code mismatches"
+WI,Dean Health Plan,1060134,150341,14.2,Patient not covered on that date,22.7,Run an eligibility check the day before and the day of service
+WI,Group Health Cooperative of South Central Wisconsin,192406,16891,8.8,Patient not covered on that date,8.9,Run an eligibility check the day before and the day of service
+WI,HealthPartners Insurance Company,581533,37577,6.5,Administrative error,16.2,"Scrub for duplicates, missing fields, late filing and code mismatches"
+WI,Medica Community Health Plan,607414,101801,16.8,Administrative error,48.1,"Scrub for duplicates, missing fields, late filing and code mismatches"
+WI,"MercyCare HMO, Inc.",189559,20778,11.0,Patient not covered on that date,13.4,Run an eligibility check the day before and the day of service
+WI,Network Health Plan,689952,117572,17.0,Administrative error,20.8,"Scrub for duplicates, missing fields, late filing and code mismatches"
+WI,Quartz Health Benefit Plans Corporation,740493,81636,11.0,Administrative error,88.2,"Scrub for duplicates, missing fields, late filing and code mismatches"
+WI,"Security Health Plan of Wisconsin, Inc.",1292753,287953,22.3,Administrative error,5.9,"Scrub for duplicates, missing fields, late filing and code mismatches"
+WI,"UnitedHealthcare of Wisconsin, Inc.",1102539,179349,16.3,No prior authorization or referral,20.6,Confirm the authorization or referral number is on file before the visit
+WV,Highmark Blue Cross Blue Shield West Virginia,3515717,707610,20.1,Patient not covered on that date,6.6,Run an eligibility check the day before and the day of service
+WY,Blue Cross Blue Shield of Wyoming,1633878,333000,20.4,Administrative error,53.9,"Scrub for duplicates, missing fields, late filing and code mismatches"
+WY,UnitedHealthcare Insurance Company,113714,19901,17.5,No prior authorization or referral,22.9,Confirm the authorization or referral number is on file before the visit
